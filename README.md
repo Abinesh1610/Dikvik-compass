@@ -45,3 +45,108 @@ The production site is generated in `dist/`.
 
 ## Notes
 No API keys or backend are required. The Google Fonts import is optional; the app falls back to system sans-serif fonts if offline.
+
+
+
+
+
+
+
+
+
+
+
+
+# 🧭 Dikvik Compass
+
+**Dikvik Compass** is a modern, responsive digital compass web application designed to help users identify directions with a simple and intuitive interface.
+
+Built using React.js and modern web technologies, the application provides a smooth user experience with a clean design and interactive compass functionality.
+
+## ✨ Features
+
+- 🧭 Modern digital compass interface
+- 📍 Real-time device orientation support (on supported devices)
+- 🔄 Interactive compass rotation
+- 📱 Fully responsive design
+- 🎨 Clean and professional UI
+- ⚡ Fast performance with Vite
+- 🌐 Browser-based application
+- 🔐 No account required
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+- Device Orientation API
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Visual Studio Code (recommended)
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/Dikvik-Compass.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd Dikvik-Compass
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## 🌍 Live Demo
+
+Coming Soon!
+
+## 👨‍💻 Developer
+
+**Abinesh Y.**
+
+B.E. Computer Science and Engineering
+
+GitHub: https://github.com/Abinesh1610
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+⭐ If you like this project, consider giving it a star!
